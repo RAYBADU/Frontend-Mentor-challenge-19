@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Frontend Mentor | Room homepage</title>
+  </head>
+  <body class="font-[league_spartan]">
+    <div class="grid md:grid-cols-2 sm:grid-cols-1">
+      <!-- hero image 1 -->
+      <header
+        class="bg-[url('images/desktop-image-hero-1.jpg')] bg-cover bg-center h-[33rem] w-full px-4 max-md:bg-[url('images/mobile-image-hero-1.jpg')] relative"
+      >
+        <!-- hero image 2 -->
+        <div class="absolute w-full left-0">
+          <img
+            src="./images/desktop-image-hero-2.jpg"
+            class="w-full h-[33rem] max-md:hidden opacity-0 -translate-y-0 transition-all duration-500"
+            id="hero-image-2"
+            alt=""
+          />
+          <img
+            src="./images/mobile-image-hero-2.jpg"
+            class="w-full h-[33rem] md:hidden opacity-0 -translate-y-0 transition-all duration-500"
+            alt=""
+            id="mobile-hero-image-2"
+          />
+        </div>
+        <!-- hero image 3 -->
+        <div class="absolute w-full left-0">
+          <img
+            src="./images/desktop-image-hero-3.jpg"
+            class="w-full h-[33rem] max-md:hidden opacity-0 -translate-y-0 transition-all duration-500"
+            id="hero-image-3"
+            alt=""
+          />
+          <img
+            src="./images/mobile-image-hero-3.jpg"
+            class="w-full h-[33rem] hidden"
+            alt=""
+          />
+        </div>
+        <nav class="flex items-center py-8 px-5 space-x-5">
+          <div class="md:hidden z-1000">
+            <img
+              src="./images/icon-hamburger.svg"
+              alt=""
+              class="cursor-pointer"
+              id="ham-btn"
+            />
+          </div>
+          <img src="./images/logo.svg" alt="" class="max-md:mx-auto z-1000" />
+          <ul class="text-white flex space-x-5 text-lg max-md:hidden z-1000">
+            <li><a href="#">home</a></li>
+            <li><a href="#">shop</a></li>
+            <li><a href="#">about</a></li>
+            <li><a href="#">contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- MOBILE NAVIGATION -->
+        <div
+          class="bg-[#0006] fixed inset-0 z-1000 transition-all -translate-y-full duration-500 opacity-0"
+          id="menu"
+        >
+          <div
+            class="fixed inset-0 bg-white h-20 z-1000 flex items-center justify-between px-10"
+          >
+            <img
+              src="./images/icon-close.svg"
+              alt=""
+              class="w-5 cursor-pointer"
+              id="close-btn"
+            />
+            <ul class="flex space-x-5 font-semibold">
+              <li><a href="#">home</a></li>
+              <li><a href="#">shop</a></li>
+              <li><a href="#">about</a></li>
+              <li><a href="#">contact</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- slider for small screens -->
+        <div
+          class="absolute bg-black flex space-x-8 py-2 px-6 bottom-0 right-0 md:hidden"
+        >
+          <img
+            src="./images/icon-angle-left.svg"
+            alt="icon-angle-left"
+            class="cursor-pointer"
+            id="mobile-left-arrow"
+          />
+          <img
+            src="./images/icon-angle-right.svg"
+            alt=""
+            class="cursor-pointer"
+            id="mobile-right-arrow"
+          />
+        </div>
+      </header>
+      <!-- text-section -->
+      <section
+        class="flex flex-col justify-center px-15 max-md:py-8 relative max-md:px-8"
+      >
+        <!-- hero text 1 -->
+        <div
+          class="transition-all duration-500 -translate-y-0"
+          id="hero-text-1"
+        >
+          <h1 class="text-4xl font-bold">
+            Discover innovative ways to decorate
+          </h1>
+          <p class="text-[hsl(0,0%,63%)] py-4">
+            We provide unmatched quality, comfort, and style for property owners
+            across the country. Our experts combine form and function in
+            bringing your vision to life. Create a room in your own style with
+            our collection and make your property a reflection of you and what
+            you love.
+          </p>
+          <h1
+            class="mt-10 text-xl text-[hsl(0,0%,27%)] leading-relaxed tracking-[0.5rem]"
+          >
+            SHOP NOW
+            <span class="i"
+              ><img src="./images/icon-arrow.svg" alt="" class="inline ml-10"
+            /></span>
+          </h1>
+        </div>
+        <!-- hero text-2 -->
+        <div class="hidden" id="hero-text-2">
+          <h1 class="text-4xl font-bold">
+            We are available all across the globe
+          </h1>
+          <p class="text-[hsl(0,0%,63%)] py-4">
+            With stores all over the world, it's easy for you to find furniture
+            for your home or place of business. Locally, we’re in most major
+            cities throughout the country. Find the branch nearest you using our
+            store locator. Any questions? Don't hesitate to contact us today.
+          </p>
+          <h1
+            class="mt-10 text-xl text-[hsl(0,0%,27%)] leading-relaxed tracking-[0.5rem]"
+          >
+            SHOP NOW
+            <span class="i"
+              ><img src="./images/icon-arrow.svg" alt="" class="inline ml-10"
+            /></span>
+          </h1>
+        </div>
+        <!-- slider for large screens -->
+        <div
+          class="absolute bg-black flex space-x-8 py-4 px-8 bottom-0 left-0 max-md:hidden"
+        >
+          <img
+            src="./images/icon-angle-left.svg"
+            alt="icon-angle-left"
+            class="cursor-pointer"
+            id="left-arrow"
+          />
+          <img
+            src="./images/icon-angle-right.svg"
+            alt=""
+            class="cursor-pointer"
+            id="right-arrow"
+          />
+        </div>
+      </section>
+    </div>
+    <!-- next three divs -->
+    <div class="grid md:grid-cols-3">
+      <!-- about section image dark -->
+      <section class="leading-relaxed">
+        <img src="./images/image-about-dark.jpg" alt="" class="w-full" />
+      </section>
+
+      <section class="">
+        <div class="flex flex-col justify-center py-5 px-4">
+          <h1 class="font-semibold text-center text-xl">ABOUT OUR FURNITURE</h1>
+          <p class="text-[hsl(0,0%,63%)] text-lg py-5">
+            Our multifunctional collection blends design and function to suit
+            your individual taste. Make each room unique, or pick a cohesive
+            theme that best express your interests and what inspires you. Find
+            the furniture pieces you need, from traditional to contemporary
+            styles or anything in between. Product specialists are available to
+            help you create your dream space.
+          </p>
+        </div>
+      </section>
+
+      <!-- about section image light -->
+      <section class="">
+        <img src="./images/image-about-light.jpg" alt="" class="w-full" />
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
